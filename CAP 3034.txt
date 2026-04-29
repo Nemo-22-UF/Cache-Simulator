@@ -1,0 +1,36 @@
+CAP 3034
+EEE 4720
+
+
+ISM 3004
+SDS 3481 
+WIS 2552
+
+-clases faltantes: 
+
+STA3032 - Engineering Statistics DONE
+EEL4744C - Microprocessor Applications DONE 
+CEN3031 - Introduction to Software Engineering DONE 
+EEL4712C - Digital Design
+COP4600 - Operating Systems DONE 
+EEL3135 - Intro to Signals/Systems 
+EGS4034 - Professional Ethics DONE
+Computer Engineering Design 1 DONE
+Computer Engineering Design 2
+
+-Computer Engineering Technical Elective Groups
+0 of 1 Requirements Satisfied
+
+At least 12 technical elective credits must be from the CISE and/or ECE department(s). Qualifying technical electives include, unless otherwise excluded:
+•	4000-level or higher CpE program courses 
+•	4000-level or higher CISE courses
+•	3000-level CAP prefix CISE courses
+•	3000-level or higher ECE courses
+•	4000-level or higher Mathematics Dept. courses
+•	3000-level or higher Physics Dept. courses
+•	4000-level or higher Statistics Dept. courses
+•	Other course approved by program coordinator
+The following courses do not qualify as technical electives (i.e., are excluded):
+•	Required courses
+•	EEL 3000, EEL 3003, EEL 3834, EEL 3872 
+Students should check prerequisites when planning their major electives. Students should discuss electives with an advisor in the department. Individual study, co-op, internship, research, and special topics credits must be approved.
