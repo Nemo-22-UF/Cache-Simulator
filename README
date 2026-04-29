@@ -1,0 +1,15 @@
+# Cache Simulator (C++)
+
+## Description
+Simulates cache behavior using direct-mapped and set-associative configurations.
+
+## Features
+- Hit/miss tracking
+- Configurable cache size and block size
+- Performance output (hit rate)
+
+## Tech
+C++
+
+## Example Output
+Displays hits, accesses, and hit rate
